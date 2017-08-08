@@ -8,7 +8,7 @@ Here we'll explain the expected workflow for mono-player game.
         4. Click on _Accept_ button
     2. First set of cards
         1. Player get **one** random **black** card from _Unused black cards deck_
-        2. Player get **five** random **white** cards from _Unused white cards deck_
+        2. Player get **ten** random **white** cards from _Unused white cards deck_
     3. Make a move
         1. Select N white cards to fulfill N empty spaces at black card
         2. Click on _Done_ button
